@@ -1,0 +1,167 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  transition: all 0.3s ease;
+  font-family:Arial;
+}
+
+/* BODY */
+body{
+  transition:0.3s ease;
+}
+
+/* CONTAINER */
+.container{
+  padding:30px;
+  text-align:center;
+  animation: fadePage 0.6s ease;
+}
+
+/* DARK MODE */
+.dark{
+  background:#0f0f0f;
+  color:white;
+}
+
+/* LIGHT MODE */
+.light{
+  background:#f5f5f5;
+  color:#111;
+}
+
+/* PAGE ANIMATION */
+@keyframes fadePage{
+  from{
+    opacity:0;
+    transform:translateY(20px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* PROFILE */
+.profile{
+  margin-bottom:20px;
+}
+
+.avatar{
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid #00bcd4;
+  transition:0.4s ease;
+}
+
+.avatar:hover{
+  transform:scale(1.1) rotate(2deg);
+}
+
+/* TITLE */
+.title{
+  color:#00bcd4;
+  font-size:40px;
+}
+
+.subtitle{
+  opacity:0.8;
+}
+
+/* CARD */
+.card{
+  padding:20px;
+  margin:20px auto;
+  border-radius:15px;
+  max-width:600px;
+  transition:0.3s ease;
+}
+
+/* DARK CARD */
+.dark .card{
+  background:#1e1e1e;
+  color:white;
+}
+
+/* LIGHT CARD */
+.light .card{
+  background:white;
+  color:#111;
+}
+
+/* HOVER CARD */
+.card:hover{
+  transform:translateY(-8px) scale(1.02);
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* TOGGLE BUTTON */
+.toggle{
+  padding:10px 15px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  background:#00bcd4;
+  color:black;
+  font-weight:bold;
+  margin-bottom:20px;
+  transition:0.3s ease;
+}
+
+.toggle:hover{
+  transform:scale(1.05);
+  opacity:0.9;
+}
+
+/* SKILLS */
+.skill{
+  text-align:left;
+  margin:15px 0;
+}
+
+.skill p{
+  font-weight:bold;
+  margin-bottom:5px;
+}
+
+.bar{
+  background:#333;
+  height:10px;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.light .bar{
+  background:#ddd;
+}
+
+.bar div{
+  height:100%;
+  background:#00bcd4;
+}
+
+/* LINKS */
+.links{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.links a{
+  padding:10px 15px;
+  background:#00bcd4;
+  color:black;
+  text-decoration:none;
+  border-radius:10px;
+  font-weight:bold;
+  transition:0.3s ease;
+}
+
+.links a:hover{
+  transform:scale(1.1);
+  background:white;
+  letter-spacing:1px;
+}
